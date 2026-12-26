@@ -3,28 +3,28 @@
 class Herdsman < Formula
   desc "Terminal workspace for running coding agents, with stacked panes"
   homepage "https://github.com/remziduzagac/herdsman"
-  version "0.4.0"
+  version "0.4.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.0/herdsman-macos-aarch64"
-      sha256 "a77cff5b8f5541c52035357593522313354da189c1429367e0fcb3255a0127b0"
+      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.1/herdsman-macos-aarch64"
+      sha256 "28b702ef5a2a334cdb5fedb34534f993c141f13fd56529d84cc32273385eb2a1"
     end
     on_intel do
-      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.0/herdsman-macos-x86_64"
-      sha256 "7109f5dd3a2ee23060eabb9feda65a5ab09fca6bd4fb008588c205426dc86a72"
+      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.1/herdsman-macos-x86_64"
+      sha256 "d8a0719a92e89ebbd31d94e952cdd18c7cc988cf8d29b352855fc16194febaa8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.0/herdsman-linux-aarch64"
-      sha256 "866e57c16b5c6d8ba8ce3c2fce9d3b2918069527dfafbf6ab91c2c9fb367c34a"
+      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.1/herdsman-linux-aarch64"
+      sha256 "8fdac1b39dab33d681ba8ba0821e5db66758851af1425951768e933c0bfb65f8"
     end
     on_intel do
-      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.0/herdsman-linux-x86_64"
-      sha256 "c6e706fbb578d9e491ed1de54db63c44f322075e3f5fce4b092537b76a3ed238"
+      url "https://github.com/remziduzagac/herdsman/releases/download/v0.4.1/herdsman-linux-x86_64"
+      sha256 "63c357dfa3118a1325878f73cd21e0673737e8118ed6a8f76f8d0495f0927a93"
     end
   end
 
